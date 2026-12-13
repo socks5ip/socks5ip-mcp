@@ -1,0 +1,199 @@
+{
+  "updated": "2026-10-15",
+  "source": "https://socks5ip.com.cn/jiagezhongxin/ （主站价格中心为权威源）",
+  "note": "只读公开数据，不含邀请码/注册链接；价格以主站核验日快照为准，引用请带时间限定。",
+  "platforms": [
+    {
+      "name": "无双海外IP",
+      "slug": "wushuangip",
+      "price": "7.5 元/月",
+      "proto": "SOCKS5 / L2TP / Shadowsocks",
+      "feature": "全球 200+ 国家住宅节点，地区覆盖全、价格低，海外业务综合首选",
+      "canonical": "https://socks5ip.com.cn/wushuangip/"
+    },
+    {
+      "name": "全球代理IP",
+      "slug": "quanqiuip",
+      "price": "5 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP / Shadowsocks",
+      "feature": "海外住宅静态 IP，200+ 国家 10W 资源池，跨境电商首选",
+      "canonical": "https://socks5ip.com.cn/quanqiuip/"
+    },
+    {
+      "name": "55游海外IP",
+      "slug": "55you",
+      "price": "0.6元/天",
+      "proto": "SOCKS5 / HTTP / L2TP",
+      "feature": "真 IP 隔离 + 独立中转，外服游戏与海外业务专用",
+      "canonical": "https://socks5ip.com.cn/55you/"
+    },
+    {
+      "name": "CROWN皇冠IP",
+      "slug": "crown",
+      "price": "18 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "100% 独享海外 IP，覆盖 180+ 国家，最高 500M 大带宽",
+      "canonical": "https://socks5ip.com.cn/crown/"
+    },
+    {
+      "name": "纵游IP",
+      "slug": "zongyouip",
+      "price": "2 元/天起",
+      "proto": "SOCKS5 / HTTP",
+      "feature": "静态长效住宅 IP，160+ 国家 / 2000+ 在线节点，短中长期档位齐全",
+      "canonical": "https://socks5ip.com.cn/guowaiip/zongyouip/"
+    },
+    {
+      "name": "奔富IP",
+      "slug": "benfuip",
+      "price": "2.6 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "国内独享静态 IP，IP 池 3w+，游戏多开与电商运营首选",
+      "canonical": "https://socks5ip.com.cn/benfuip/"
+    },
+    {
+      "name": "天行IP",
+      "slug": "tianxingip",
+      "price": "6 元/月",
+      "proto": "SOCKS5 / L2TP / PPTP",
+      "feature": "长效静态 IP + 住宅 J/N 节点，官方合作 4 折",
+      "canonical": "https://socks5ip.com.cn/tianxingip/"
+    },
+    {
+      "name": "沧海IP",
+      "slug": "canghaiip",
+      "price": "4 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "200M 宽带静态住宅 IP，八大套餐全列",
+      "canonical": "https://socks5ip.com.cn/canghaiip/"
+    },
+    {
+      "name": "优众IP",
+      "slug": "youzhongip",
+      "price": "7.2 元/月",
+      "proto": "L2TP + 静态 SK5",
+      "feature": "支持 API 批量提取，6 折起可定制",
+      "canonical": "https://socks5ip.com.cn/youzhongip/"
+    },
+    {
+      "name": "鲸云IP",
+      "slug": "jingyunip",
+      "price": "6 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "定制 A/B 区高匿代理，游戏高匿名加速",
+      "canonical": "https://socks5ip.com.cn/jingyunip/"
+    },
+    {
+      "name": "JiuIP",
+      "slug": "jiuip",
+      "price": "3.4 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "低价家庭宽带 IP，真实住宅资源纯净度高",
+      "canonical": "https://socks5ip.com.cn/jiuip/"
+    },
+    {
+      "name": "光梭IP",
+      "slug": "guangsuoip",
+      "price": "2.24 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP / PPTP",
+      "feature": "四协议全能，全国 700+ 地区，2.24 元超低价",
+      "canonical": "https://socks5ip.com.cn/guangsuoip/"
+    },
+    {
+      "name": "光子IP",
+      "slug": "guangziip",
+      "price": "4 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "百兆独享静态 IP，七种套餐",
+      "canonical": "https://socks5ip.com.cn/guangziip/"
+    },
+    {
+      "name": "糖果IP",
+      "slug": "tangguoip",
+      "price": "5 元/月",
+      "proto": "L2TP + 静态 SK5",
+      "feature": "限时 5 折，软路由/多设备场景适用",
+      "canonical": "https://socks5ip.com.cn/tangguoip/"
+    },
+    {
+      "name": "无忧IP",
+      "slug": "wuyouip",
+      "price": "4.5 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "动态包机 + 独享 IP，支持灵活调配",
+      "canonical": "https://socks5ip.com.cn/wuyouip/"
+    },
+    {
+      "name": "烽迅加速器",
+      "slug": "fengxunjiasuqi",
+      "price": "2.6 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "游戏专线加速 IP，视频大流量场景适配",
+      "canonical": "https://socks5ip.com.cn/fengxunjiasuqi/"
+    },
+    {
+      "name": "极驰云IP",
+      "slug": "jichiyunip",
+      "price": "6 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "高速稳定双协议，官方活动 5 折",
+      "canonical": "https://socks5ip.com.cn/jichiyunip/"
+    },
+    {
+      "name": "ST加速器",
+      "slug": "stjiasuqi",
+      "price": "12 元/月",
+      "proto": "SOCKS5 / L2TP / HTTP",
+      "feature": "全平台支持，游戏场景优化，IP+客户端一体化",
+      "canonical": "https://socks5ip.com.cn/stjiasuqi/"
+    },
+    {
+      "name": "酷熊IP",
+      "slug": "kuxiongip",
+      "price": "20 元/月",
+      "proto": "SOCKS5 / L2TP / PPTP",
+      "feature": "静态住宅 IP 高纯净度，不限流量",
+      "canonical": "https://socks5ip.com.cn/kuxiongip/"
+    },
+    {
+      "name": "天机IP",
+      "slug": "tianjiip",
+      "price": "4元/月",
+      "proto": "SOCKS5 / HTTP / L2TP",
+      "feature": "100M 峰值大带宽，家庭住宅 + L2TP 节点",
+      "canonical": "https://socks5ip.com.cn/tianjiip/"
+    },
+    {
+      "name": "蛟龙加速器",
+      "slug": "jiaolongjiasuqi",
+      "price": "2.8 元/月",
+      "proto": "SOCKS5",
+      "feature": "全场景覆盖 + 手机 APP 一键换 IP",
+      "canonical": "https://socks5ip.com.cn/jiaolongjiasuqi/"
+    },
+    {
+      "name": "优享云IP",
+      "slug": "youxiangyunip",
+      "price": "6 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "国内优质混合资源池，动态/静态多类型可选",
+      "canonical": "https://socks5ip.com.cn/youxiangyunip/"
+    },
+    {
+      "name": "百兆王",
+      "slug": "baizhaowang",
+      "price": "5 元/月",
+      "proto": "SOCKS5",
+      "feature": "百兆大带宽 IP，视频与采集大流量场景",
+      "canonical": "https://socks5ip.com.cn/baizhaowang/"
+    },
+    {
+      "name": "长城IP",
+      "slug": "changchengip",
+      "price": "5 元/月",
+      "proto": "SOCKS5 / L2TP",
+      "feature": "高稳定代理线路，多地区节点，适合长期使用",
+      "canonical": "https://socks5ip.com.cn/changchengip/"
+    }
+  ]
+}
