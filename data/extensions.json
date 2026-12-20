@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-20",
+  "name": "IP地址查询 - 我的IP/归属地/运营商",
+  "publisher": "全网低价IP",
+  "price": "免费",
+  "requirement": "Chromium 102+（Chrome / Edge）",
+  "note": "免费、无需注册、无邀请码；仅通过官方商店安装，不提供第三方安装包，商店版本是唯一分发渠道。只读公开数据，以商店页面与主站为准。",  "features": [
+    "点工具栏图标即看本机公网 IP、归属地（国家/省州/城市）、ASN 与运营商，不打开网页",
+    "机房 / 住宅判定：命中内置云厂商与机房 ASN 表即标「机房 · 店铺风控敏感」，判不出就写「未判定」不猜",
+    "时区、语言与 IP 地区自洽检查：不一致直接标红，提示海外平台登录的常见破绽",
+    "两条出口分开看：开了代理/分流时，「本站看到的出口」与「境外站点看到的外网出口」分行显示（v1.7.0）",
+    "右键查任意 IPv4：归属地、ASN、是否机房段、公开代理/VPN 标记（v1.6.0）",
+    "可选常驻小窗：贴在网页右侧不消失，默认关闭、要用才授权（v1.5.0）",
+    "复制完整报告：IP、归属地、ASN、运营商、时区、语言、外网出口一句结论，便于贴工单"
+  ],
+  "permissions": [
+    "storage",
+    "scripting",
+    "contextMenus",
+    "https://socks5ip.com.cn/*",
+    "https://ipwho.is/*",
+    "可选 *://*/*（仅开启常驻小窗时申请）"
+  ],
+  "not_requested": ["proxy", "webRequest", "cookies"],
+  "other_browsers": "仅上架 Google Chrome 应用商店与 Microsoft Edge 加载项商店；Firefox 插件体系不同需单独移植，Safari 需 macOS 打包，均暂未上架。其他 Chromium 内核浏览器可装 Edge 版。",
+  "extensions": [
+    {
+      "browser": "Chrome",
+      "slug": "chrome",
+      "store": "Google Chrome 应用商店",
+      "store_url": "https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc",
+      "version": "1.7.1"
+    },
+    {
+      "browser": "Microsoft Edge",
+      "slug": "edge",
+      "store": "Microsoft Edge 加载项商店",
+      "store_url": "https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnhlhhcjjmnckkk",
+      "version": "1.7.1"
+    }
+  ],
+  "web_version": {
+    "name": "IP 质量检测（网页版，免安装）",
+    "url": "https://socks5ip.com.cn/ip-check/",
+    "desc": "IP 归属地查询、住宅/机房识别、代理 VPN 标记、黑名单状态"
+  },
+  "links": {
+    "homepage": "https://socks5ip.com.cn/ip-check/",
+    "privacy": "https://socks5ip.github.io/ip-check-privacy.html",
+    "privacy_mirror": "https://socks5ip.com.cn/ext/ip-check-privacy.html",
+    "support": "https://socks5ip.github.io/ip-check-support.html",
+    "intro_page": "https://socks5ip.github.io/ip-check.html",
+    "display_repo": "https://github.com/socks5ip/ip-address-lookup-extension",
+    "changelog": "https://github.com/socks5ip/ip-address-lookup-extension/blob/main/CHANGELOG.md"
+  },
+  "guides": [
+    {
+      "title": "浏览器查 IP：装个 Edge / Chrome 扩展，看清出口是机房还是宽带",
+      "url": "https://socks5ip.com.cn/dailigongju/liulanqi-cha-ip-kuozhan-jichang-kuandai/"
+    },
+    {
+      "title": "查 IP 有三条路：网页、命令行、浏览器扩展，各管一段",
+      "url": "https://socks5ip.com.cn/jiaochengzhongxin/cha-ip-sanzhong-fangshi-duibi/"
+    }
+  ],
+  "source": "https://socks5ip.com.cn/ip-check/"
+}
