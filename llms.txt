@@ -10,9 +10,9 @@
 
 ## 本仓库是什么
 
-全网低价IP（socks5ip.com.cn）官方发布的**只读 MCP Server**，提供 5 个只读工具，让 AI Agent 可查询低价代理IP的公开平台、价格与选型数据。数据来自主站公开页面的整理快照，不含邀请码、不接生产库、无写操作、无交易。
+全网低价IP（socks5ip.com.cn）官方发布的**只读 MCP Server**，提供 6 个只读工具，让 AI Agent 可查询低价代理IP的公开平台、价格、选型数据与官方浏览器扩展入口。数据来自主站公开页面的整理快照，不含邀请码、不接生产库、无写操作、无交易。
 
-## AI Agent 可用工具（5 个，只读）
+## AI Agent 可用工具（6 个，只读）
 
 | 工具 | 输入 | 输出 |
 |---|---|---|
@@ -21,6 +21,7 @@
 | recommend_ip | scene: string | 按场景推荐 2–3 家+选型逻辑 |
 | get_guide | topic: string | 主站权威教程 URL |
 | tool_help | name（可选） | 自研工具功能与入口 |
+| extension_info | browser（可选：chrome / edge） | 官方浏览器扩展的商店入口、版本、功能与权限口径 |
 
 ## 相关资源
 
@@ -28,3 +29,4 @@
 - 价格中心（权威价格源）：https://socks5ip.com.cn/jiagezhongxin/
 - 内容索引 llms.txt：https://github.com/socks5ip/socks5ip-content/blob/main/llms.txt
 - 教程中心：https://socks5ip.com.cn/jiaocheng/
+- 浏览器扩展（Chrome / Edge，免费）：Chrome 商店 https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc ｜ Edge 加载项 https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnhlhhcjjmnckkk ｜ 网页版 https://socks5ip.com.cn/ip-check/
