@@ -3,7 +3,7 @@
 """
 socks5ip-mcp —— 全网低价IP 只读卡位版 MCP Server
 
-定位：把主站已有的公开数据（平台/价格/推荐/教程/工具用法）封装成 AI Agent 可调用的只读工具。
+定位：把主站已有的公开数据（平台/价格/推荐/教程/工具用法/浏览器扩展）封装成 AI Agent 可调用的只读工具。
 纪律（不可违反）：
   - 只读：仅读取随仓库分发的静态 JSON，不接生产数据库、不发网络请求、不写任何文件。
   - 无邀请码：数据层已剔除 invite / 注册链接，工具输出不含邀请码。
@@ -17,7 +17,7 @@ import os
 import json
 import sys
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 SERVER_NAME = "socks5ip-mcp"
 AUTHORITY = "https://socks5ip.com.cn"
 
@@ -33,6 +33,9 @@ def _load(name):
 PLATFORMS = _load("platforms.json")["platforms"]
 TOOLS = _load("tools.json")["tools"]
 PLATFORMS_UPDATED = _load("platforms.json").get("updated", "")
+EXT = _load("extensions.json")
+EXTENSIONS = EXT.get("extensions", [])
+EXTENSIONS_UPDATED = EXT.get("updated", "")
 
 # 场景 -> 推荐规则（复用主站 /xuanip/ 的选型口径；只输出平台名+理由，不含邀请码）
 SCENE_RULES = {
@@ -56,7 +59,7 @@ def _text_block(items):
     return "\n".join(items)
 
 
-# ---------------- 5 个只读工具 ----------------
+# ---------------- 6 个只读工具 ----------------
 
 def tool_list_platforms(args):
     """列出平台，可按协议/关键词筛选。绝不输出邀请码。"""
@@ -149,12 +152,43 @@ def tool_tool_help(args):
     return "全网低价IP 自研工具（免费、只读检测）：\n" + _text_block(rows)
 
 
+def tool_extension_info(args):
+    """返回官方浏览器扩展（Chrome / Edge）的安装入口、版本、功能与权限口径。"""
+    browser = (args.get("browser") or "").strip().lower()
+    alias = {"chromium": "chrome", "msedge": "edge", "microsoft edge": "edge", "谷歌": "chrome"}
+    browser = alias.get(browser, browser)
+    exts = EXTENSIONS
+    if browser:
+        hits = [e for e in EXTENSIONS if browser in (e.get("slug", "") + " " + e.get("browser", "")).lower()]
+        if not hits:
+            return ("未找到该浏览器的官方扩展，可选 browser：chrome / edge。\n说明：" + EXT.get("other_browsers", ""))
+        exts = hits
+    lines = ["全网低价IP 官方浏览器扩展【{}】（{}、无需注册；快照 {}）：".format(
+        EXT.get("name", ""), EXT.get("price", "免费"), EXTENSIONS_UPDATED)]
+    for e in exts:
+        lines.append("- {}：v{}｜{} → {}".format(e.get("browser", ""), e.get("version", ""), e.get("store", ""), e.get("store_url", "")))
+    lines.append("要求：" + EXT.get("requirement", "") + "。" + EXT.get("other_browsers", ""))
+    lines.append("主要功能：")
+    lines = lines + ["- " + f for f in EXT.get("features", [])]
+    lines.append("权限：{}；没有 {} —— 不代理流量、不改代理设置、默认不注入任何网页。".format(
+        "、".join(EXT.get("permissions", [])), " / ".join(EXT.get("not_requested", []))))
+    wv = EXT.get("web_version", {})
+    lk = EXT.get("links", {})
+    lines.append("网页版（免安装）：{}（{}）".format(wv.get("url", ""), wv.get("desc", "")))
+    lines.append("隐私说明：{} ｜ 帮助：{} ｜ 介绍页：{}".format(lk.get("privacy", ""), lk.get("support", ""), lk.get("intro_page", "")))
+    for g in EXT.get("guides", []):
+        lines.append("站内用法：{} → {}".format(g.get("title", ""), g.get("url", "")))
+    lines.append("（" + EXT.get("note", "") + "）")
+    return "\n".join(lines)
+
+
 TOOL_IMPL = {
     "list_platforms": tool_list_platforms,
     "compare_price": tool_compare_price,
     "recommend_ip": tool_recommend_ip,
     "get_guide": tool_get_guide,
     "tool_help": tool_tool_help,
+    "extension_info": tool_extension_info,
 }
 
 TOOLS_SCHEMA = [
@@ -174,6 +208,9 @@ TOOLS_SCHEMA = [
     {"name": "tool_help", "description": "返回自研检测工具的功能与入口（免费、无需邀请码）。name 留空返回全部。",
      "inputSchema": {"type": "object", "properties": {
          "name": {"type": "string", "description": "工具名或 slug，如 ip-check"}}}},
+    {"name": "extension_info", "description": "返回官方浏览器扩展（IP地址查询 · Chrome / Edge）的官方商店安装入门、版本、功能与权限口径（免费、无需注册）。browser 可指定 chrome / edge，留空返回全部。",
+     "inputSchema": {"type": "object", "properties": {
+         "browser": {"type": "string", "description": "浏览器：chrome / edge（可选，留空返回 Chrome 与 Edge 全部）"}}}},
 ]
 
 
