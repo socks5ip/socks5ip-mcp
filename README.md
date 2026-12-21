@@ -36,7 +36,7 @@
 
 | 浏览器 | 官方商店详情页直链 | 当前版本 |
 |---|---|---|
-| Chrome（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc | v1.7.1 |
+| Chrome（Chromium 102+） | https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc | v1.7.1 |
 | Microsoft Edge（Chromium 102+） | https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnhlhhcjjmnckkk | v1.7.1 |
 
 扩展名「IP地址查询 - 我的IP/归属地/运营商」：点工具栏图标即看出口 IP、归属地、ASN 与运营商，识别机房 / 住宅出口，检查时区与语言是否自洽；支持右键查任意 IPv4 与可选常驻小窗。**免费、无需注册、不代理流量、不改代理设置**；权限只有 `storage`、`scripting`、`contextMenus` 与两个域名，没有 `proxy` / `webRequest` / `cookies`。Firefox、Safari 暂未上架。网页版免安装：https://socks5ip.com.cn/ip-check/ ；展示与文档仓：https://github.com/socks5ip/ip-address-lookup-extension 。
