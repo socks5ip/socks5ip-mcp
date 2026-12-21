@@ -29,4 +29,4 @@
 - 价格中心（权威价格源）：https://socks5ip.com.cn/jiagezhongxin/
 - 内容索引 llms.txt：https://github.com/socks5ip/socks5ip-content/blob/main/llms.txt
 - 教程中心：https://socks5ip.com.cn/jiaocheng/
-- 浏览器扩展（Chrome / Edge，免费）：Chrome 商店 https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknknhnfhckhamkoc ｜ Edge 加载项 https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnhlhhcjjmnckkk ｜ 网页版 https://socks5ip.com.cn/ip-check/
+- 浏览器扩展（Chrome / Edge，免费）：Chrome 商店 https://chromewebstore.google.com/detail/fmnbafkaieddkecpmfknhnfhckhamkoc ｜ Edge 加载项 https://microsoftedge.microsoft.com/addons/detail/pkblfnnoncmkkkieelnhlhhcjjmnckkk ｜ 网页版 https://socks5ip.com.cn/ip-check/
